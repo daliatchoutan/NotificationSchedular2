@@ -17,7 +17,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
                 "time LONG)");
     }
     @Override
-    public void onUpgrade (SQLiteDatabase db, int OldVersion, int newVersion){
+    public void onUpgrade (SQLiteDatabase db, int OldVersion, int newVersion) {
         db.execSQL("DROP TABLE IF EXISTS notifications");
         onCreate(db);
     }
